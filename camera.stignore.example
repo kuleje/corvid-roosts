@@ -1,0 +1,8 @@
+// Optional: receiving side of a phone camera folder synced with Syncthing. Copy it there as .stignore.
+// First match wins. Takes only still photos named IMGyyyymmddHHMMSS*.jpg/.heic, from November 2026 on.
+// Collages and gallery edits (IMG...~2.jpg) would count the same birds twice.
+(?i)*COLLAGE*
+*~*
+!(?i)/IMG20261[12]*.{jpg,jpeg,heic}
+!(?i)/IMG202[7-9]*.{jpg,jpeg,heic}
+*

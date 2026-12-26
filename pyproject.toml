@@ -1,0 +1,24 @@
+[project]
+name = "corvid-roosts"
+version = "0.1.0"
+requires-python = ">=3.12,<3.14"
+dependencies = [
+    "opencv-python-headless",
+    "numpy",
+    "pillow",
+    "torch",
+    "transformers",
+    "scipy>=1.18.1",
+    "pillow-heif>=1.9.0",
+]
+
+[tool.uv]
+package = false
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-cpu" }

@@ -1,0 +1,21 @@
+.venv/
+__pycache__/
+
+# made on this machine: map data, job state, reports, logs
+data/
+state/
+reports/
+results/
+photos/
+LOG.md
+
+# personal: settings and notes about one observer and one machine
+settings.toml
+CLAUDE.local.md
+camera.stignore
+
+# phone photos carry GPS, never commit one by accident
+*.[jJ][pP][gG]
+*.[jJ][pP][eE][gG]
+*.[hH][eE][iI][cC]
+*.pbf

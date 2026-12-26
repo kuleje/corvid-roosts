@@ -1,0 +1,8 @@
+# Copy to settings.toml (ignored by git) and edit.
+
+# Folder with your phone photos, for example one that Syncthing fills. Photos are only read, never changed.
+photo_dir = "~/Pictures/phone"
+
+# The city's form asks whether this is your first report: "tak" (yes) or "nie" (no).
+# Leave it out and every report asks you.
+# first_report = "nie"
