@@ -1,5 +1,7 @@
 # corvid-roosts
 
+[Wersja polska](README.pl.md)
+
 A small helper for people who report where rooks, jackdaws and crows sleep in Warsaw. It takes the phone photos from
 your evening walk, finds the ones with birds sleeping in trees, helps count the birds, works out the street and
 district, and prepares the answers for the city's survey. You check every report, and nothing is sent without your yes.
@@ -163,7 +165,7 @@ ready. The author runs it with Claude Code and a personal job scheduler called `
 
 ## Licences
 
-- **This code:** not chosen yet.
+- **This code:** [MIT](LICENSE), © 2026 Filip Stachnik.
 - **Map data:** © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), available under the
   [Open Database License (ODbL) 1.0](https://opendatacommons.org/licenses/odbl/1-0/), from an extract by
   [Geofabrik](https://download.geofabrik.de/europe/poland/mazowieckie.html). `data/warsaw.json` is made from it, so if

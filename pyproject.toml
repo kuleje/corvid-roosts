@@ -2,6 +2,7 @@
 name = "corvid-roosts"
 version = "0.1.0"
 requires-python = ">=3.12,<3.14"
+license = "MIT"
 dependencies = [
     "opencv-python-headless",
     "numpy",
